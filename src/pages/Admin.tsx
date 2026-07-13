@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { useLanguage } from '../context/LanguageContext';
 import { Download, Search, Settings, Users, Home as HomeIcon } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import './Admin.css';
@@ -21,7 +20,6 @@ const mockLeads: Lead[] = [
 ];
 
 const Admin: React.FC = () => {
-  const { language } = useLanguage();
   const [leads, setLeads] = useState<Lead[]>(mockLeads);
   const [searchTerm, setSearchTerm] = useState('');
 

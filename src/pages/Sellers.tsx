@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { CheckCircle, TrendingUp, Shield, Users } from 'lucide-react';
+import { TrendingUp, Shield, Users } from 'lucide-react';
 import './Sellers.css';
 
 const Sellers: React.FC = () => {

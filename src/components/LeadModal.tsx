@@ -4,7 +4,7 @@ import { X, CheckCircle, MessageCircle } from 'lucide-react';
 import './LeadModal.css';
 
 const LeadModal: React.FC = () => {
-  const { t, language } = useLanguage();
+  const { language } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success'>('idle');
   
